@@ -1,0 +1,1 @@
+/home/ti-fribal/.config/omarchy/current/theme/neovim.lua
